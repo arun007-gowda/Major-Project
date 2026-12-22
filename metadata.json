@@ -1,0 +1,8 @@
+{
+  "name": "SAVE BOX — Smart Automated Vacccination Enclosure",
+  "description": "Industrial IoT monitoring platform for ESP32-based portable thermoelectric cooling, battery backup analysis, and real-time Wi-Fi WebSocket telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

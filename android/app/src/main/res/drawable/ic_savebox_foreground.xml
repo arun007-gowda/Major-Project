@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Insulated Vaccination Enclosure Frame inside 66dp safe zone -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeColor="#06B6D4"
+        android:strokeWidth="2.8"
+        android:pathData="M28,31 L80,31 Q84,31 84,35 L84,73 Q84,77 80,77 L28,77 Q24,77 24,73 L24,35 Q24,31 28,31 Z" />
+    <!-- Thermal Lid Seal -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2"
+        android:pathData="M24,41 L84,41" />
+    <!-- Cooling Airflow Waves -->
+    <path
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M31,52 C34.5,49 38,49 41.5,52 C45,55 48.5,55 52,52" />
+    <path
+        android:strokeColor="#14B8A6"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M31,61 C34.5,58 38,58 41.5,61 C45,64 48.5,64 52,61" />
+    <!-- Battery Pack Symbol -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="2.2"
+        android:pathData="M61,48 L73,48 Q75,48 75,50 L75,66 Q75,68 73,68 L61,68 Q59,68 59,66 L59,50 Q59,48 61,48 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M64.5,44.5 L69.5,44.5 L69.5,47.5 L64.5,47.5 Z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M62,55 L72,55 L72,65 L62,65 Z" />
+</vector>

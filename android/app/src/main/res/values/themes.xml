@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SaveBox" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#070B14</item>
+        <item name="android:navigationBarColor">#0A101D</item>
+        <item name="android:windowBackground">#070B14</item>
+    </style>
+</resources>
